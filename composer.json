@@ -1,6 +1,6 @@
 {
-    "name": "cakmalik/livewire-generic-table",
-    "description": "A reusable and customizable generic table component for Livewire 3.",
+    "name": "betech-id/livewire-generic-table",
+    "description": "A reusable and customizable generic table component for Livewire 3 (BeTech fork of cakmalik/livewire-generic-table).",
     "keywords": [
         "livewire",
         "table",
@@ -20,6 +20,9 @@
         "php": "^8.1",
         "livewire/livewire": "^3.0",
         "spatie/laravel-package-tools": "^1.16"
+    },
+    "replace": {
+        "cakmalik/livewire-generic-table": "self.version"
     },
     "require-dev": {
         "larastan/larastan": "^2.0",
